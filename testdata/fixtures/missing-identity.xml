@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic fixture: one test case has no name attribute. -->
+<testsuites>
+  <testsuite name="checkout">
+    <testcase classname="shop.CartTest" name="adds_item" time="0.012"/>
+    <testcase classname="shop.CartTest" time="0.050">
+      <failure message="SYNTHETIC-FAILURE-MESSAGE">SYNTHETIC-STACK-TRACE</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

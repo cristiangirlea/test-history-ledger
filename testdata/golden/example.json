@@ -1,0 +1,253 @@
+{
+  "schema": "test-history-ledger/v1",
+  "totals": {
+    "runs": 2,
+    "attempts": 3,
+    "tests": 4,
+    "files_ingested": 3,
+    "files_duplicate_ignored": 1,
+    "files_unreadable": 0,
+    "results": {
+      "failed": 3,
+      "passed": 5,
+      "skipped": 2,
+      "unknown": 0
+    },
+    "pass_rate": "0.6250",
+    "recovered_on_retry": 1
+  },
+  "runs": [
+    {
+      "run": "run-a",
+      "attempts": [
+        {
+          "attempt": 1,
+          "files_ingested": 1,
+          "files_duplicate_ignored": 1,
+          "files_unreadable": 0,
+          "results": {
+            "failed": 2,
+            "passed": 1,
+            "skipped": 1,
+            "unknown": 0
+          }
+        },
+        {
+          "attempt": 2,
+          "files_ingested": 1,
+          "files_duplicate_ignored": 0,
+          "files_unreadable": 0,
+          "results": {
+            "failed": 1,
+            "passed": 1,
+            "skipped": 0,
+            "unknown": 0
+          }
+        }
+      ]
+    },
+    {
+      "run": "run-b",
+      "attempts": [
+        {
+          "attempt": 1,
+          "files_ingested": 1,
+          "files_duplicate_ignored": 0,
+          "files_unreadable": 0,
+          "results": {
+            "failed": 0,
+            "passed": 3,
+            "skipped": 1,
+            "unknown": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "fingerprint": "@FP_ADDS_ITEM@",
+      "suite": "checkout",
+      "class": "shop.CartTest",
+      "case": "adds_item",
+      "params": "",
+      "results": {
+        "failed": 0,
+        "passed": 2,
+        "skipped": 0,
+        "unknown": 0
+      },
+      "pass_rate": "1.0000",
+      "runs_recovered_on_retry": 0,
+      "runs": [
+        {
+          "run": "run-a",
+          "final_status": "passed",
+          "recovered_on_retry": false,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "passed",
+              "duration_s": "0.010",
+              "occurrences": 1
+            }
+          ]
+        },
+        {
+          "run": "run-b",
+          "final_status": "passed",
+          "recovered_on_retry": false,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "passed",
+              "duration_s": "0.011",
+              "occurrences": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fingerprint": "@FP_APPLIES_DISCOUNT@",
+      "suite": "checkout",
+      "class": "shop.CartTest",
+      "case": "applies_discount",
+      "params": "code-SAVE10",
+      "results": {
+        "failed": 1,
+        "passed": 2,
+        "skipped": 0,
+        "unknown": 0
+      },
+      "pass_rate": "0.6667",
+      "runs_recovered_on_retry": 1,
+      "runs": [
+        {
+          "run": "run-a",
+          "final_status": "passed",
+          "recovered_on_retry": true,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "failed",
+              "duration_s": "0.250",
+              "occurrences": 1
+            },
+            {
+              "attempt": 2,
+              "status": "passed",
+              "duration_s": "0.200",
+              "occurrences": 1
+            }
+          ]
+        },
+        {
+          "run": "run-b",
+          "final_status": "passed",
+          "recovered_on_retry": false,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "passed",
+              "duration_s": "0.240",
+              "occurrences": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fingerprint": "@FP_LEGACY_EXPORT@",
+      "suite": "checkout",
+      "class": "shop.CartTest",
+      "case": "legacy_export",
+      "params": "",
+      "results": {
+        "failed": 0,
+        "passed": 0,
+        "skipped": 2,
+        "unknown": 0
+      },
+      "pass_rate": "",
+      "runs_recovered_on_retry": 0,
+      "runs": [
+        {
+          "run": "run-a",
+          "final_status": "skipped",
+          "recovered_on_retry": false,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "skipped",
+              "duration_s": "",
+              "occurrences": 1
+            }
+          ]
+        },
+        {
+          "run": "run-b",
+          "final_status": "skipped",
+          "recovered_on_retry": false,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "skipped",
+              "duration_s": "",
+              "occurrences": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fingerprint": "@FP_AUTHORIZES_CARD@",
+      "suite": "checkout",
+      "class": "shop.PaymentTest",
+      "case": "authorizes_card",
+      "params": "",
+      "results": {
+        "failed": 2,
+        "passed": 1,
+        "skipped": 0,
+        "unknown": 0
+      },
+      "pass_rate": "0.3333",
+      "runs_recovered_on_retry": 0,
+      "runs": [
+        {
+          "run": "run-a",
+          "final_status": "failed",
+          "recovered_on_retry": false,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "failed",
+              "duration_s": "0.300",
+              "occurrences": 1
+            },
+            {
+              "attempt": 2,
+              "status": "failed",
+              "duration_s": "0.310",
+              "occurrences": 1
+            }
+          ]
+        },
+        {
+          "run": "run-b",
+          "final_status": "passed",
+          "recovered_on_retry": false,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "passed",
+              "duration_s": "0.290",
+              "occurrences": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
