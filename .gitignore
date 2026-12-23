@@ -1,0 +1,5 @@
+/test-history-ledger
+/test-history-ledger.exe
+/dist/
+*.test
+*.out
