@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic fixture: a fourth independent run, with one test that exists in no earlier run. -->
+<testsuites>
+  <testsuite name="checkout" tests="5" failures="1" skipped="1" hostname="synthetic-host.invalid" timestamp="2001-01-04T00:00:00">
+    <testcase classname="shop.CartTest" name="adds_item" time="0.013"/>
+    <testcase classname="shop.CartTest" name="applies_discount[code-SAVE10]" time="0.245"/>
+    <testcase classname="shop.CartTest" name="legacy_export">
+      <skipped message="SYNTHETIC-SKIP-REASON"/>
+    </testcase>
+    <testcase classname="shop.PaymentTest" name="authorizes_card" time="0.340">
+      <error message="SYNTHETIC-ERROR-MESSAGE" type="TimeoutError">SYNTHETIC-STACK-TRACE</error>
+    </testcase>
+    <testcase classname="shop.PaymentTest" name="refunds_order" time="0.150"/>
+  </testsuite>
+</testsuites>

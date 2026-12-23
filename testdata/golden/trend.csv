@@ -1,0 +1,5 @@
+fingerprint,suite,class,case,params,trend,sequence,runs_present,runs_passed,runs_recovered,runs_failed,runs_skipped,runs_unknown
+@FP_ADDS_ITEM@,checkout,shop.CartTest,adds_item,,stable_pass,PPP,3,3,0,0,0,0
+@FP_APPLIES_DISCOUNT@,checkout,shop.CartTest,applies_discount,code-SAVE10,recurring_recovery,RPR,3,1,2,0,0,0
+@FP_LEGACY_EXPORT@,checkout,shop.CartTest,legacy_export,,no_signal,SSS,3,0,0,0,3,0
+@FP_AUTHORIZES_CARD@,checkout,shop.PaymentTest,authorizes_card,,recurring_failure,FPF,3,1,0,2,0,0

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic fixture: a third independent run in which the same two tests fail again. -->
+<testsuites>
+  <testsuite name="checkout" tests="4" failures="2" skipped="1" hostname="synthetic-host.invalid" timestamp="2001-01-03T00:00:00">
+    <testcase classname="shop.CartTest" name="adds_item" time="0.012"/>
+    <testcase classname="shop.CartTest" name="applies_discount[code-SAVE10]" time="0.260">
+      <failure message="SYNTHETIC-FAILURE-MESSAGE" type="AssertionError">SYNTHETIC-STACK-TRACE</failure>
+    </testcase>
+    <testcase classname="shop.CartTest" name="legacy_export">
+      <skipped message="SYNTHETIC-SKIP-REASON"/>
+    </testcase>
+    <testcase classname="shop.PaymentTest" name="authorizes_card" time="0.320">
+      <error message="SYNTHETIC-ERROR-MESSAGE" type="TimeoutError">SYNTHETIC-STACK-TRACE</error>
+    </testcase>
+  </testsuite>
+</testsuites>

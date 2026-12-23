@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic fixture: an independent run (not a retry of run-a). -->
+<testsuites>
+  <testsuite name="checkout" tests="4" failures="0" skipped="1" hostname="synthetic-host.invalid" timestamp="2001-01-02T00:00:00">
+    <testcase classname="shop.CartTest" name="adds_item" time="0.011"/>
+    <testcase classname="shop.CartTest" name="applies_discount[code-SAVE10]" time="0.240"/>
+    <testcase classname="shop.CartTest" name="legacy_export">
+      <skipped message="SYNTHETIC-SKIP-REASON"/>
+    </testcase>
+    <testcase classname="shop.PaymentTest" name="authorizes_card" time="0.290"/>
+  </testsuite>
+</testsuites>

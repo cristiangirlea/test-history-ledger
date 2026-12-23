@@ -1,0 +1,6 @@
+fingerprint,suite,class,case,params,change,recovery_change,baseline_coverage,baseline_sequence,baseline_runs_present,baseline_runs_passed,baseline_runs_recovered,baseline_runs_failed,baseline_runs_skipped,baseline_runs_unknown,baseline_failure_rate,candidate_coverage,candidate_sequence,candidate_runs_present,candidate_runs_passed,candidate_runs_recovered,candidate_runs_failed,candidate_runs_skipped,candidate_runs_unknown,candidate_failure_rate
+@FP_ADDS_ITEM@,checkout,shop.CartTest,adds_item,,unchanged,same,sufficient,PP,2,2,0,0,0,0,0.0000,sufficient,PP,2,2,0,0,0,0,0.0000
+@FP_APPLIES_DISCOUNT@,checkout,shop.CartTest,applies_discount,code-SAVE10,unchanged,same,sufficient,RP,2,1,1,0,0,0,0.0000,sufficient,RP,2,1,1,0,0,0,0.0000
+@FP_LEGACY_EXPORT@,checkout,shop.CartTest,legacy_export,,insufficient_data,unknown,unknown,SS,2,0,0,0,2,0,,unknown,SS,2,0,0,0,2,0,
+@FP_AUTHORIZES_CARD@,checkout,shop.PaymentTest,authorizes_card,,regressed,same,sufficient,FP,2,1,0,1,0,0,0.5000,sufficient,FF,2,0,0,2,0,0,1.0000
+@FP_REFUNDS_ORDER@,checkout,shop.PaymentTest,refunds_order,,insufficient_data,unknown,absent,..,0,0,0,0,0,0,,insufficient,.P,1,1,0,0,0,0,0.0000

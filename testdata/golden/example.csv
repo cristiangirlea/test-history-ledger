@@ -1,0 +1,11 @@
+fingerprint,suite,class,case,params,run,attempt,status,duration_s,occurrences,run_final_status,recovered_on_retry
+@FP_ADDS_ITEM@,checkout,shop.CartTest,adds_item,,run-a,1,passed,0.010,1,passed,false
+@FP_ADDS_ITEM@,checkout,shop.CartTest,adds_item,,run-b,1,passed,0.011,1,passed,false
+@FP_APPLIES_DISCOUNT@,checkout,shop.CartTest,applies_discount,code-SAVE10,run-a,1,failed,0.250,1,passed,true
+@FP_APPLIES_DISCOUNT@,checkout,shop.CartTest,applies_discount,code-SAVE10,run-a,2,passed,0.200,1,passed,true
+@FP_APPLIES_DISCOUNT@,checkout,shop.CartTest,applies_discount,code-SAVE10,run-b,1,passed,0.240,1,passed,false
+@FP_LEGACY_EXPORT@,checkout,shop.CartTest,legacy_export,,run-a,1,skipped,,1,skipped,false
+@FP_LEGACY_EXPORT@,checkout,shop.CartTest,legacy_export,,run-b,1,skipped,,1,skipped,false
+@FP_AUTHORIZES_CARD@,checkout,shop.PaymentTest,authorizes_card,,run-a,1,failed,0.300,1,failed,false
+@FP_AUTHORIZES_CARD@,checkout,shop.PaymentTest,authorizes_card,,run-a,2,failed,0.310,1,failed,false
+@FP_AUTHORIZES_CARD@,checkout,shop.PaymentTest,authorizes_card,,run-b,1,passed,0.290,1,passed,false

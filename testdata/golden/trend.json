@@ -1,0 +1,89 @@
+{
+  "schema": "test-history-ledger/trend/v2",
+  "window": {
+    "max_runs": 20,
+    "runs_available": 3,
+    "runs_considered": 3,
+    "runs": [
+      "run-a",
+      "run-b",
+      "run-c"
+    ],
+    "incomplete_evidence": {
+      "runs_affected": 0,
+      "files_unreadable": 0,
+      "attempts_missing": 0
+    }
+  },
+  "totals": {
+    "tests": 4,
+    "recurring_failure": 1,
+    "recurring_recovery": 1,
+    "failed_once": 0,
+    "recovered_once": 0,
+    "stable_pass": 1,
+    "no_signal": 1
+  },
+  "tests": [
+    {
+      "fingerprint": "@FP_ADDS_ITEM@",
+      "suite": "checkout",
+      "class": "shop.CartTest",
+      "case": "adds_item",
+      "params": "",
+      "trend": "stable_pass",
+      "sequence": "PPP",
+      "runs_present": 3,
+      "runs_passed": 3,
+      "runs_recovered": 0,
+      "runs_failed": 0,
+      "runs_skipped": 0,
+      "runs_unknown": 0
+    },
+    {
+      "fingerprint": "@FP_APPLIES_DISCOUNT@",
+      "suite": "checkout",
+      "class": "shop.CartTest",
+      "case": "applies_discount",
+      "params": "code-SAVE10",
+      "trend": "recurring_recovery",
+      "sequence": "RPR",
+      "runs_present": 3,
+      "runs_passed": 1,
+      "runs_recovered": 2,
+      "runs_failed": 0,
+      "runs_skipped": 0,
+      "runs_unknown": 0
+    },
+    {
+      "fingerprint": "@FP_LEGACY_EXPORT@",
+      "suite": "checkout",
+      "class": "shop.CartTest",
+      "case": "legacy_export",
+      "params": "",
+      "trend": "no_signal",
+      "sequence": "SSS",
+      "runs_present": 3,
+      "runs_passed": 0,
+      "runs_recovered": 0,
+      "runs_failed": 0,
+      "runs_skipped": 3,
+      "runs_unknown": 0
+    },
+    {
+      "fingerprint": "@FP_AUTHORIZES_CARD@",
+      "suite": "checkout",
+      "class": "shop.PaymentTest",
+      "case": "authorizes_card",
+      "params": "",
+      "trend": "recurring_failure",
+      "sequence": "FPF",
+      "runs_present": 3,
+      "runs_passed": 1,
+      "runs_recovered": 0,
+      "runs_failed": 2,
+      "runs_skipped": 0,
+      "runs_unknown": 0
+    }
+  ]
+}

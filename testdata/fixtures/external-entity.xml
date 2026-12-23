@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE testsuites [
+  <!ENTITY leak SYSTEM "http://synthetic-host.invalid/never-fetched">
+]>
+<testsuites>
+  <testsuite name="checkout">
+    <testcase classname="shop.CartTest" name="&leak;" time="0.010"/>
+  </testsuite>
+</testsuites>

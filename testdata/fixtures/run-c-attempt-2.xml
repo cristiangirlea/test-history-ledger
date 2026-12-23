@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic fixture: explicit retry of run-c that re-executed the two failed tests. -->
+<testsuites>
+  <testsuite name="checkout" tests="2" failures="1" hostname="synthetic-host.invalid" timestamp="2001-01-03T00:05:00">
+    <testcase classname="shop.CartTest" name="applies_discount[code-SAVE10]" time="0.210"/>
+    <testcase classname="shop.PaymentTest" name="authorizes_card" time="0.330">
+      <error message="SYNTHETIC-ERROR-MESSAGE" type="TimeoutError">SYNTHETIC-STACK-TRACE</error>
+    </testcase>
+  </testsuite>
+</testsuites>

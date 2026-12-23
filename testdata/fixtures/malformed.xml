@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="checkout">
+    <testcase classname="shop.CartTest" name="adds_item" time="0.010"/>
+    <testcase classname="shop.CartTest" name="truncated_report" time="0.0

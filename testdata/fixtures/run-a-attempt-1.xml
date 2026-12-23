@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic fixture. All names, hosts and messages are invented. -->
+<testsuites>
+  <testsuite name="checkout" tests="4" failures="2" skipped="1" hostname="synthetic-host.invalid" timestamp="2001-01-01T00:00:00">
+    <properties>
+      <property name="user.name" value="synthetic-person"/>
+    </properties>
+    <testcase classname="shop.CartTest" name="adds_item" time="0.010"/>
+    <testcase classname="shop.CartTest" name="applies_discount[code-SAVE10]" time="0.250">
+      <failure message="SYNTHETIC-FAILURE-MESSAGE" type="AssertionError">SYNTHETIC-STACK-TRACE line 1
+SYNTHETIC-STACK-TRACE line 2</failure>
+      <system-out>SYNTHETIC-LOG-OUTPUT contact synthetic-person@example.invalid</system-out>
+    </testcase>
+    <testcase classname="shop.CartTest" name="legacy_export">
+      <skipped message="SYNTHETIC-SKIP-REASON"/>
+    </testcase>
+    <testcase classname="shop.PaymentTest" name="authorizes_card" time="0.300">
+      <error message="SYNTHETIC-ERROR-MESSAGE" type="TimeoutError">SYNTHETIC-STACK-TRACE</error>
+    </testcase>
+  </testsuite>
+</testsuites>

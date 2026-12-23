@@ -1,0 +1,198 @@
+{
+  "schema": "test-history-ledger/compare/v2",
+  "min_runs": 2,
+  "baseline": {
+    "kind": "runs",
+    "from": "run-a",
+    "to": "run-b",
+    "runs": [
+      "run-a",
+      "run-b"
+    ],
+    "runs_without_time": 0,
+    "incomplete_evidence": {
+      "runs_affected": 0,
+      "files_unreadable": 0,
+      "attempts_missing": 0
+    }
+  },
+  "candidate": {
+    "kind": "runs",
+    "from": "run-c",
+    "to": "run-d",
+    "runs": [
+      "run-c",
+      "run-d"
+    ],
+    "runs_without_time": 0,
+    "incomplete_evidence": {
+      "runs_affected": 0,
+      "files_unreadable": 0,
+      "attempts_missing": 0
+    }
+  },
+  "totals": {
+    "tests": 5,
+    "regressed": 1,
+    "improved": 0,
+    "unchanged": 2,
+    "insufficient_data": 2
+  },
+  "tests": [
+    {
+      "fingerprint": "@FP_ADDS_ITEM@",
+      "suite": "checkout",
+      "class": "shop.CartTest",
+      "case": "adds_item",
+      "params": "",
+      "change": "unchanged",
+      "recovery_change": "same",
+      "baseline": {
+        "coverage": "sufficient",
+        "sequence": "PP",
+        "runs_present": 2,
+        "runs_passed": 2,
+        "runs_recovered": 0,
+        "runs_failed": 0,
+        "runs_skipped": 0,
+        "runs_unknown": 0,
+        "failure_rate": "0.0000"
+      },
+      "candidate": {
+        "coverage": "sufficient",
+        "sequence": "PP",
+        "runs_present": 2,
+        "runs_passed": 2,
+        "runs_recovered": 0,
+        "runs_failed": 0,
+        "runs_skipped": 0,
+        "runs_unknown": 0,
+        "failure_rate": "0.0000"
+      }
+    },
+    {
+      "fingerprint": "@FP_APPLIES_DISCOUNT@",
+      "suite": "checkout",
+      "class": "shop.CartTest",
+      "case": "applies_discount",
+      "params": "code-SAVE10",
+      "change": "unchanged",
+      "recovery_change": "same",
+      "baseline": {
+        "coverage": "sufficient",
+        "sequence": "RP",
+        "runs_present": 2,
+        "runs_passed": 1,
+        "runs_recovered": 1,
+        "runs_failed": 0,
+        "runs_skipped": 0,
+        "runs_unknown": 0,
+        "failure_rate": "0.0000"
+      },
+      "candidate": {
+        "coverage": "sufficient",
+        "sequence": "RP",
+        "runs_present": 2,
+        "runs_passed": 1,
+        "runs_recovered": 1,
+        "runs_failed": 0,
+        "runs_skipped": 0,
+        "runs_unknown": 0,
+        "failure_rate": "0.0000"
+      }
+    },
+    {
+      "fingerprint": "@FP_LEGACY_EXPORT@",
+      "suite": "checkout",
+      "class": "shop.CartTest",
+      "case": "legacy_export",
+      "params": "",
+      "change": "insufficient_data",
+      "recovery_change": "unknown",
+      "baseline": {
+        "coverage": "unknown",
+        "sequence": "SS",
+        "runs_present": 2,
+        "runs_passed": 0,
+        "runs_recovered": 0,
+        "runs_failed": 0,
+        "runs_skipped": 2,
+        "runs_unknown": 0,
+        "failure_rate": ""
+      },
+      "candidate": {
+        "coverage": "unknown",
+        "sequence": "SS",
+        "runs_present": 2,
+        "runs_passed": 0,
+        "runs_recovered": 0,
+        "runs_failed": 0,
+        "runs_skipped": 2,
+        "runs_unknown": 0,
+        "failure_rate": ""
+      }
+    },
+    {
+      "fingerprint": "@FP_AUTHORIZES_CARD@",
+      "suite": "checkout",
+      "class": "shop.PaymentTest",
+      "case": "authorizes_card",
+      "params": "",
+      "change": "regressed",
+      "recovery_change": "same",
+      "baseline": {
+        "coverage": "sufficient",
+        "sequence": "FP",
+        "runs_present": 2,
+        "runs_passed": 1,
+        "runs_recovered": 0,
+        "runs_failed": 1,
+        "runs_skipped": 0,
+        "runs_unknown": 0,
+        "failure_rate": "0.5000"
+      },
+      "candidate": {
+        "coverage": "sufficient",
+        "sequence": "FF",
+        "runs_present": 2,
+        "runs_passed": 0,
+        "runs_recovered": 0,
+        "runs_failed": 2,
+        "runs_skipped": 0,
+        "runs_unknown": 0,
+        "failure_rate": "1.0000"
+      }
+    },
+    {
+      "fingerprint": "@FP_REFUNDS_ORDER@",
+      "suite": "checkout",
+      "class": "shop.PaymentTest",
+      "case": "refunds_order",
+      "params": "",
+      "change": "insufficient_data",
+      "recovery_change": "unknown",
+      "baseline": {
+        "coverage": "absent",
+        "sequence": "..",
+        "runs_present": 0,
+        "runs_passed": 0,
+        "runs_recovered": 0,
+        "runs_failed": 0,
+        "runs_skipped": 0,
+        "runs_unknown": 0,
+        "failure_rate": ""
+      },
+      "candidate": {
+        "coverage": "insufficient",
+        "sequence": ".P",
+        "runs_present": 1,
+        "runs_passed": 1,
+        "runs_recovered": 0,
+        "runs_failed": 0,
+        "runs_skipped": 0,
+        "runs_unknown": 0,
+        "failure_rate": "0.0000"
+      }
+    }
+  ]
+}
